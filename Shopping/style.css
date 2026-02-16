@@ -1,0 +1,13 @@
+img{
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+    background: lavenderblush;
+    background: radial-gradient(white 30%, lavenderblush 70%);
+}
+
+.fa-star,
+.fa-star-half{
+    color: sandybrown;
+    padding: 3% 0;
+}
